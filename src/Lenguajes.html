@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CEARTEE - Lista de Juegos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Lenguajes.css">
+
+
+  <!-- Scripts -->
+  <script src="./Lenguajes.js"></script>
+
+
+
+</head>
+<body>
+
+  <!-- ========== FONDO ANIMADO ========== -->
+  <div class="bg-animation">
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- ========== CONTENEDOR PRINCIPAL ========== -->
+  <div class="main-container">
+    
+    <!-- Header -->
+    <header class="header">
+      <button class="btn-back" onclick="goBack()">
+        <span class="btn-icon">←</span>
+        <span class="btn-text">Volver</span>
+      </button>
+      <div class="header-title">
+        <span class="header-emoji"></span>
+        <h1>Lenguajes</h1>
+      </div>
+      <div class="header-count">
+        <span class="count-number">15</span>
+        <span class="count-text">juegos</span>
+      </div>
+    </header>
+
+    <!-- Barra de búsqueda -->
+    <div class="search-bar" id="search-bar">
+      <span class="search-icon">🔍</span>
+      <input type="text" class="search-input" placeholder="Buscar juego..." id="searchInput" onkeyup="filterGames()">
+    </div>
+
+    <!-- Lista de juegos -->
+    <div class="games-list" id="gamesList">
+      
+      <!-- Juego 1 -->
+<div class="game-card" 
+     data-name="4 Cuentos" 
+     data-file="assets/juegos/CuatroCuentos.jclic.zip"
+     onclick="window.location.href='vista.html?actividad=assets/juegos/CuatroCuentos.jclic.zip&nombre=4 Cuentos'">
+     <div class="game-icon"><img src="./assets/img_lenguajes/4_cuentos.png" style="width: 70px;"></div>
+  <div class="game-info">
+    <h3 class="game-title">4 Cuentos</h3>
+    <p class="game-description">Arma el rompecabezas de animales salvajes</p>
+    <div class="game-meta">
+      <span class="meta-item">
+        <span class="meta-icon">⭐</span>
+        <span>Fácil</span>
+      </span>
+      <span class="meta-item">
+        <span class="meta-icon">👶</span>
+        <span>4-6 años</span>
+      </span>
+      <span class="meta-item">
+        <span class="meta-icon">⏱️</span>
+        <span>5 min</span>
+      </span>
+    </div>
+  </div>
+  <div class="game-action">
+    <div class="play-btn">
+      <span>▶</span>
+    </div>
+    <span class="play-text">JUGAR</span>
+  </div>
+</div>
+
+      <!-- Juegos 2-5 (igual, asegúrate que data-file y onclick coincidan) -->
+     
+      <div class="game-card" data-name="Actividad 5 años infantil" data-file="assets/juegos/Actividad5anosinfantil.jclic.zip"onclick="playGame('Act. Infantil 5 Años', 'assets/juegos/Actividad5anosinfantil.jclic.zip')"  >
+        <div class="game-icon"><img src="./assets/img_lenguajes/Cincoanos.png" style="width: 70px;"></div>
+        <div class="game-info">
+          <h3 class="game-title">Actividad 5 años infantil</h3>
+          <p class="game-description">Completa el puzzle con frutas deliciosas</p>
+          <div class="game-meta">
+            <span class="meta-item"><span class="meta-icon">⭐</span><span>Fácil</span></span>
+            <span class="meta-item"><span class="meta-icon">👶</span><span>3-5 años</span></span>
+            <span class="meta-item"><span class="meta-icon">⏱️</span><span>4 min</span></span>
+          </div>
+        </div>
+        <div class="game-action">
+          <div class="play-btn"><span>▶</span></div>
+          <span class="play-text">JUGAR</span>
+        </div>
+      </div>
+
+      <!-- ... resto de juegos con misma estructura ... -->
+
+    
+
+
+
+<!--Juego 3 -->
+
+
+<div class="game-card" data-name="Aprende a leer con l,m,s,p,t,n" data-file="assets/juegos/Aprendealeer.jclic.zip"onclick="playGame('Aprende a leer con l,m,s,p,t,n', 'assets/juegos/Aprendealeer.jclic.zip')"   >
+        <div class="game-icon"><img src="./assets/img_lenguajes/Aprende_a_leer.png" style="width: 70px;"></div>
+        <div class="game-info">
+          <h3 class="game-title">Aprende a leer con l,m,s,p,t,n</h3>
+          <p class="game-description">Completa el puzzle con frutas deliciosas</p>
+          <div class="game-meta">
+            <span class="meta-item"><span class="meta-icon">⭐</span><span>Fácil</span></span>
+            <span class="meta-item"><span class="meta-icon">👶</span><span>3-5 años</span></span>
+            <span class="meta-item"><span class="meta-icon">⏱️</span><span>4 min</span></span>
+          </div>
+        </div>
+        <div class="game-action">
+          <div class="play-btn"><span>▶</span></div>
+          <span class="play-text">JUGAR</span>
+        </div>
+      </div>
+
+     
+
+    
+
+
+
+    <!--Juego 4 -->
+
+
+<div class="game-card" data-name="Aprendo jugando" data-file="assets/juegos/Aprendojugando.jclic.zip"onclick="playGame('Aprende jugando', 'assets/juegos/Aprendojugando.jclic.zip')"   >
+        <div class="game-icon"><img src="./assets/img_lenguajes/Aprendojugando.png" style="width: 70px;"></div>
+        <div class="game-info">
+          <h3 class="game-title">Aprendo jugando</h3>
+          <p class="game-description">Completa el puzzle con frutas deliciosas</p>
+          <div class="game-meta">
+            <span class="meta-item"><span class="meta-icon">⭐</span><span>Fácil</span></span>
+            <span class="meta-item"><span class="meta-icon">👶</span><span>3-5 años</span></span>
+            <span class="meta-item"><span class="meta-icon">⏱️</span><span>4 min</span></span>
+          </div>
+        </div>
+        <div class="game-action">
+          <div class="play-btn"><span>▶</span></div>
+          <span class="play-text">JUGAR</span>
+        </div>
+      </div>
+
+     
+
+    
+
+
+<!--Juego 5 -->
+
+<div class="game-card" data-name="CaperucitaRoja" data-file="assets/juegos/CaperucitaRoja.jclic.zip"onclick="playGame('Caperucita roja', 'assets/juegos/CaperucitaRoja.jclic.zip')"   >
+        <div class="game-icon"><img src="./assets/img_lenguajes/Caperucitaroja.png" style="width: 70px;"></div>
+        <div class="game-info">
+          <h3 class="game-title">Caperucita Roja</h3>
+          <p class="game-description">Completa el puzzle con frutas deliciosas</p>
+          <div class="game-meta">
+            <span class="meta-item"><span class="meta-icon">⭐</span><span>Fácil</span></span>
+            <span class="meta-item"><span class="meta-icon">👶</span><span>3-5 años</span></span>
+            <span class="meta-item"><span class="meta-icon">⏱️</span><span>4 min</span></span>
+          </div>
+        </div>
+        <div class="game-action">
+          <div class="play-btn"><span>▶</span></div>
+          <span class="play-text">JUGAR</span>
+        </div>
+      </div>
+
+     
+
+    
+
+
+<!--Juego 6-->
+
+<div class="game-card" data-name="Diferentesobjetos" data-file="assets/juegos/Diferentesobjetos.jclic.zip"onclick="playGame('Diferentes objetos', 'assets/juegos/Diferentesobjetos.jclic.zip')"   >
+        <div class="game-icon"><img src="./assets/img_lenguajes/Diferentesobjetos.png" style="width: 70px;"></div>
+        <div class="game-info">
+          <h3 class="game-title">Diferentes objetos</h3>
+          <p class="game-description">Completa el puzzle con frutas deliciosas</p>
+          <div class="game-meta">
+            <span class="meta-item"><span class="meta-icon">⭐</span><span>Fácil</span></span>
+            <span class="meta-item"><span class="meta-icon">👶</span><span>3-5 años</span></span>
+            <span class="meta-item"><span class="meta-icon">⏱️</span><span>4 min</span></span>
+          </div>
+        </div>
+        <div class="game-action">
+          <div class="play-btn"><span>▶</span></div>
+          <span class="play-text">JUGAR</span>
+        </div>
+      </div>
+
+     
+
+  
+
+
+    <!--Juego 7-->
+
+    <div class="game-card" data-name="El pollito Chiqui" data-file="assets/juegos/ElpollitoChiqui.jclic.zip"onclick="playGame('El pollito chiqui', 'assets/juegos/ElpollitoChiqui.jclic.zip')"  >
+        <div class="game-icon"><img src="./assets/img_lenguajes/ElPollitochiqui.png" style="width: 70px;"></div>
+        <div class="game-info">
+          <h3 class="game-title">El Pollito Chiqui</h3>
+          <p class="game-description">Completa el puzzle con frutas deliciosas</p>
+          <div class="game-meta">
+            <span class="meta-item"><span class="meta-icon">⭐</span><span>Fácil</span></span>
+            <span class="meta-item"><span class="meta-icon">👶</span><span>3-5 años</span></span>
+            <span class="meta-item"><span class="meta-icon">⏱️</span><span>4 min</span></span>
+          </div>
+        </div>
+        <div class="game-action">
+          <div class="play-btn"><span>▶</span></div>
+          <span class="play-text">JUGAR</span>
+        </div>
+      </div>
+
+     
+
+    
+
+
+    <!--Juego 8-->
+
+
+
+    <div class="game-card" data-name="El Soldadito de plomo" data-file="assets/juegos/Elsoldaditodeplomo.jclic.zip"onclick="playGame('El soldadito de plomo', 'assets/juegos/Elsoldaditodeplomo.jclic.zip')"   >
+        <div class="game-icon"><img src="./assets/img_lenguajes/El_Soldadito_de_plomo.png" style="width: 70px;"></div>
+        <div class="game-info">
+          <h3 class="game-title">El Soldadito de plomo</h3>
+          <p class="game-description">Completa el puzzle con frutas deliciosas</p>
+          <div class="game-meta">
+            <span class="meta-item"><span class="meta-icon">⭐</span><span>Fácil</span></span>
+            <span class="meta-item"><span class="meta-icon">👶</span><span>3-5 años</span></span>
+            <span class="meta-item"><span class="meta-icon">⏱️</span><span>4 min</span></span>
+          </div>
+        </div>
+        <div class="game-action">
+          <div class="play-btn"><span>▶</span></div>
+          <span class="play-text">JUGAR</span>
+        </div>
+      </div>
+
+     
+
+  
+
+
+
+    <!--Juego 9-->
+
+
+    <div class="game-card" data-name="Iniciacion a la lectura" data-file="assets/juegos/iniciacionalalectura.jclic.zip"onclick="playGame('Iniciacion a la lectura ', 'assets/juegos/iniciacionalalectura.jclic.zip')"  >
+        <div class="game-icon"><img src="./assets/img_lenguajes/Iniciacion_a_la_lectura.png" style="width: 70px;"></div>
+        <div class="game-info">
+          <h3 class="game-title">Iniciacion a la lectura</h3>
+          <p class="game-description">Completa el puzzle con frutas deliciosas</p>
+          <div class="game-meta">
+            <span class="meta-item"><span class="meta-icon">⭐</span><span>Fácil</span></span>
+            <span class="meta-item"><span class="meta-icon">👶</span><span>3-5 años</span></span>
+            <span class="meta-item"><span class="meta-icon">⏱️</span><span>4 min</span></span>
+          </div>
+        </div>
+        <div class="game-action">
+          <div class="play-btn"><span>▶</span></div>
+          <span class="play-text">JUGAR</span>
+        </div>
+      </div>
+
+     
+
+    
+
+   <!--Juego 10-->
+
+   <div class="game-card" data-name="Jack y las habichuelas mágicas" data-file="assets/juegos/Magica.jclic.zip"onclick="playGame('Jack y las habichuelas mágicas', 'assets/juegos/Magica.jclic.zip')"   >
+        <div class="game-icon"><img src="./assets/img_lenguajes/Jack.png" style="width: 70px;"></div>
+        <div class="game-info">
+          <h3 class="game-title">Jack y las habichuelas mágicas</h3>
+          <p class="game-description">Completa el puzzle con frutas deliciosas</p>
+          <div class="game-meta">
+            <span class="meta-item"><span class="meta-icon">⭐</span><span>Fácil</span></span>
+            <span class="meta-item"><span class="meta-icon">👶</span><span>3-5 años</span></span>
+            <span class="meta-item"><span class="meta-icon">⏱️</span><span>4 min</span></span>
+          </div>
+        </div>
+        <div class="game-action">
+          <div class="play-btn"><span>▶</span></div>
+          <span class="play-text">JUGAR</span>
+        </div>
+      </div>
+
+     
+
+    
+
+
+    <!--Juego 11-->
+
+    <div class="game-card" data-name="La gaviota de la Coviña" data-file="assets/juegos/gaviota.jclic.zip"onclick="playGame('La gaviota de la coviña', 'assets/juegos/gaviota.jclic.zip')"  >
+        <div class="game-icon"><img src="./assets/img_lenguajes/gaviota.png" style="width: 70px;"></div>
+        <div class="game-info">
+          <h3 class="game-title">La gaviota de la Coviña</h3>
+          <p class="game-description">Completa el puzzle con frutas deliciosas</p>
+          <div class="game-meta">
+            <span class="meta-item"><span class="meta-icon">⭐</span><span>Fácil</span></span>
+            <span class="meta-item"><span class="meta-icon">👶</span><span>3-5 años</span></span>
+            <span class="meta-item"><span class="meta-icon">⏱️</span><span>4 min</span></span>
+          </div>
+        </div>
+        <div class="game-action">
+          <div class="play-btn"><span>▶</span></div>
+          <span class="play-text">JUGAR</span>
+        </div>
+      </div>
+
+     
+
+    
+
+    <!--Juego 12-->
+
+<div class="game-card" data-name="Los cuentos del lobo" data-file="assets/juegos/lobo.jclic.zip"onclick="playGame('Los cuentos del lobo', 'assets/juegos/lobo.jclic.zip')"   >
+        <div class="game-icon"><img src="./assets/img_lenguajes/lobo.png" style="width: 70px;"></div>
+        <div class="game-info">
+          <h3 class="game-title">Los cuentos del lobo</h3>
+          <p class="game-description">Completa el puzzle con frutas deliciosas</p>
+          <div class="game-meta">
+            <span class="meta-item"><span class="meta-icon">⭐</span><span>Fácil</span></span>
+            <span class="meta-item"><span class="meta-icon">👶</span><span>3-5 años</span></span>
+            <span class="meta-item"><span class="meta-icon">⏱️</span><span>4 min</span></span>
+          </div>
+        </div>
+        <div class="game-action">
+          <div class="play-btn"><span>▶</span></div>
+          <span class="play-text">JUGAR</span>
+        </div>
+      </div>
+
+     
+
+    
+
+    <!--Juego 13-->
+
+    <div class="game-card" data-name="Nombre de los animales" data-file="assets/juegos/Nombredelosanimales.jclic.zip"onclick="playGame('Nombre de los animales', 'assets/juegos/Nombredelosanimales.jclic.zip')"  >
+        <div class="game-icon"><img src="./assets/img_lenguajes/Nombreanimales.png" style="width: 70px;"></div>
+        <div class="game-info">
+          <h3 class="game-title">Nombre de los animales</h3>
+          <p class="game-description">Completa el puzzle con frutas deliciosas</p>
+          <div class="game-meta">
+            <span class="meta-item"><span class="meta-icon">⭐</span><span>Fácil</span></span>
+            <span class="meta-item"><span class="meta-icon">👶</span><span>3-5 años</span></span>
+            <span class="meta-item"><span class="meta-icon">⏱️</span><span>4 min</span></span>
+          </div>
+        </div>
+        <div class="game-action">
+          <div class="play-btn"><span>▶</span></div>
+          <span class="play-text">JUGAR</span>
+        </div>
+      </div>
+
+     
+
+    
+
+    <!--Juego 14-->
+
+    <div class="game-card" data-name="Nombre y letras" data-file="assets/juegos/num.jclic.zip"onclick="playGame('Nombre y letras', 'assets/juegos/num.jclic.zip')"   >
+        <div class="game-icon"><img src="./assets/img_lenguajes/numeroyletras.png" style="width: 70px;"></div>
+        <div class="game-info">
+          <h3 class="game-title">Números y letras</h3>
+          <p class="game-description">Completa el puzzle con frutas deliciosas</p>
+          <div class="game-meta">
+            <span class="meta-item"><span class="meta-icon">⭐</span><span>Fácil</span></span>
+            <span class="meta-item"><span class="meta-icon">👶</span><span>3-5 años</span></span>
+            <span class="meta-item"><span class="meta-icon">⏱️</span><span>4 min</span></span>
+          </div>
+        </div>
+        <div class="game-action">
+          <div class="play-btn"><span>▶</span></div>
+          <span class="play-text">JUGAR</span>
+        </div>
+      </div>
+
+     
+
+    <div class="game-card" data-name="Las Vocales" data-file="assets/juegos/LasVocales.jclic.zip"onclick="playGame('Nombre y letras', 'assets/juegos/LasVocales.jclic.zip')"   >
+        <div class="game-icon"><img src="./assets/img_lenguajes/numeroyletras.png" style="width: 70px;"></div>
+        <div class="game-info">
+          <h3 class="game-title">Las vocales</h3>
+          <p class="game-description">Completa el puzzle con frutas deliciosas</p>
+          <div class="game-meta">
+            <span class="meta-item"><span class="meta-icon">⭐</span><span>Fácil</span></span>
+            <span class="meta-item"><span class="meta-icon">👶</span><span>3-5 años</span></span>
+            <span class="meta-item"><span class="meta-icon">⏱️</span><span>4 min</span></span>
+          </div>
+        </div>
+        <div class="game-action">
+          <div class="play-btn"><span>▶</span></div>
+          <span class="play-text">JUGAR</span>
+        </div>
+      </div>
+
+ 
+
+
+    <!-- Mensaje sin resultados -->
+    <div class="no-results" id="noResults">
+      <span class="no-results-icon">🔍</span>
+      <p>No se encontraron juegos</p>
+    </div>
+
+  </div>
+
+
+
+  <script>
+function abrirJuego(rutaZip, nombreJuego) {
+    const actividad = encodeURIComponent(rutaZip);
+    const nombre = encodeURIComponent(nombreJuego);
+    // ✅ Pasa origen=Lenguajes.html en la URL
+    window.location.href = `vista.html?actividad=${actividad}&nombre=${nombre}&origen=Lenguajes.html`;
+}
+
+
+  </script>
+
+  <script src="Lenguajes.js"></script>
+   <script src="./PrimerConfi.js/aplicar-config.js"></script>
+</body>
+</html>
